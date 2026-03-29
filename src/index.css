@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/700.css";
+@import "@fontsource/dm-sans/800.css";
+@import "@fontsource/fira-code/400.css";
+@import "@fontsource/fira-code/500.css";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-[#1A1A1A] bg-white antialiased;
+    overflow: hidden;
+  }
+  
+  /* Hide scrollbars but allow scrolling */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+:root {
+  --coral: #D97757;
+  --coral-light: #F5E6DF;
+  --coral-dark: #C4623E;
+  --bg: #FFFFFF;
+  --surface: #F9F8F7;
+  --tertiary-bg: #F1EFEC;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6B6B;
+  --text-muted: #9E9E9E;
+  --border: #E8E5E1;
+  --success: #3DAA6E;
+  --warning: #F5A623;
+  --error: #E5534B;
+  --info: #4A90D9;
+}
